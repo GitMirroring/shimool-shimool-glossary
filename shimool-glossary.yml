@@ -76,30 +76,39 @@
   fa: طراحی تیر-ستون
 -
   en: capacity
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/1/12/En-us-capacity.ogg
   fa: ظرفیت
 -
   en: coefficient
   fa: ضریب
 -
   en: column
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/d/d1/En-us-column.ogg
   fa: ستون
 -
   en: combination
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/b/b1/En-us-combination.ogg
   fa: ترکیب
 -
   en: compression force
   fa: نیروی فشاری
 -
+  en: concrete
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/9/9a/En-us-concrete.ogg
+  fa: بتن
+-
   en: concrete structure
   fa: سازه بتنی
 -
   en: connection
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/8/85/En-us-connection.ogg
   fa: اتصال
 -
   en: criteria
   fa: معیارها
 -
   en: criterion
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/4/4f/En-us-criterion.ogg
   fa: معیار
 -
   en: dead load
@@ -109,15 +118,18 @@
   fa: تغییر شکل
 -
   en: design
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/7/74/En-us-design.ogg
   fa: طراحی
 -
   en: design criteria
   fa: معیارهای طراحی
 -
   en: distance
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/2/2d/En-us-distance.ogg
   fa: فاصله
 -
   en: dynamic
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/3/37/En-us-dynamic.ogg
   fa: دینامیک، پویا
 -
   en: dynamic load
@@ -127,12 +139,14 @@
   fa: دینامیک
 -
   en: earthquake
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/4/49/En-us-earthquake.ogg
   fa: زلزله
 -
   en: earthquake load
   fa: بار زلزله
 -
   en: eccentric
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/5/5e/En-us-eccentric.ogg
   fa: برون‌محوری
 -
   en: eccentric load
@@ -142,18 +156,21 @@
   fa: برش برون‌محوری
 -
   en: edge
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/2/25/En-us-edge.ogg
   fa: لبه
 -
   en: edge distance
   fa: فاصله از لبه
 -
   en: effective
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/4/48/En-us-effective.ogg
   fa: موثر
 -
   en: effective length
   fa: طول موثر
 -
   en: elastic
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/5/54/En-us-elastic.ogg
   fa: الاستیک
 -
   en: elastic beam
@@ -166,12 +183,14 @@
   fa: پایداری الاستیک
 -
   en: energy
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/a/a5/En-us-energy.ogg
   fa: انرژی
 -
   en: energy method
   fa: روش انرژی
 -
   en: factor
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/d/d3/En-us-factor.ogg
   fa: فاکتور، ضریب
 -
   en: factor of safety
@@ -181,12 +200,15 @@
   fa: بال (تیر)
 -
   en: force
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/2/28/En-us-force.ogg
   fa: نیرو
 -
   en: frame
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/e/e8/En-us-frame.ogg
   fa: قاب
 -
   en: hole
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/5/51/En-us-hole.ogg
   fa: سوراخ
 -
   en: I-shaped
@@ -195,16 +217,22 @@
   en: lateral
   fa: جانبی
 -
+  en: live
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/b/b4/En-us-live-adj.ogg
+  fa: زنده
+-
   en: live load
   fa: بار زنده
 -
   en: load
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/a/a4/En-us-load.ogg
   fa: بار
 -
   en: loading
   fa: بارگذاری
 -
   en: moment
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/c/ce/En-us-moment.ogg
   fa: ممان
 -
   en: multistory
@@ -217,7 +245,12 @@
   fa: قاب یک طبقه
 -
   en: pipe
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/5/54/En-us-pipe.ogg
   fa: لوله
+-
+  en: plastic
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/6/6e/En-us-plastic.ogg
+  fa: پلاستیک
 -
   en: plastic analysis
   fa: آنالیز پلاستیک
@@ -241,16 +274,22 @@
   fa: ظریب کاهش
 -
   en: resistance
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/b/b0/En-us-resistance.ogg
   fa: مقاومت
 -
   en: safety factor
   fa: ضریب ایمنی
 -
   en: shear
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/a/a3/En-us-sheer.ogg
   fa: برش
 -
   en: shear strength
   fa: توان برش
+-
+  en: simple
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/b/b0/En-us-simple.ogg
+  fa: ساده
 -
   en: simple connection
   fa: اتصال ساده
@@ -259,12 +298,14 @@
   fa: دال
 -
   en: slender
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/0/01/En-us-slender.ogg
   fa: لاغر
 -
   en: slenderness
   fa: لاغری
 -
   en: stability
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/a/a1/En-us-stability.ogg
   fa: پایداری
 -
   en: stable
@@ -277,13 +318,18 @@
   fa: استاتیک
 -
   en: steel
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/f/f2/En-us-steel.ogg
   fa: فولاد
 -
   en: steel structure
   fa: سازه‌های فولادی
 -
   en: story
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/1/11/En-us-story.ogg
   fa: طبقه
+-
+  en: tensile
+  fa: کششی
 -
   en: tensile stress
   fa: تنش کششی
@@ -301,6 +347,7 @@
   fa: کلفتی
 -
   en: web
+      audio_online: https://upload.wikimedia.org/wikipedia/commons/c/c6/En-us-web.ogg
   fa: جان (تیر)
 -
   en: weld
@@ -313,6 +360,7 @@
   fa: جوشکاری
 -
   en: width
+    audio_online: https://upload.wikimedia.org/wikipedia/commons/1/16/En-us-width.ogg
   fa: عرض
 
 # This file was created on Trisquel GNU/Linux 7 using Atom text editor.
